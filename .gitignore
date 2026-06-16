@@ -1,0 +1,22 @@
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+*.egg-info/
+
+# Local data and generated outputs.
+data/
+dataset/
+datasets/
+output/
+outputs/
+results/
+tmp/
+*.npz
+*.h5
+*.hdf5
+
